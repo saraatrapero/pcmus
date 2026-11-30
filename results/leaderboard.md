@@ -1,4 +1,4 @@
-_Actualizado: 2026-11-23T17:37:21+00:00 · 20 partidas por pareja a 30 piedras_
+_Actualizado: 2026-11-30T18:39:41+00:00 · 20 partidas por pareja a 30 piedras_
 
 | # | Bot | Autores | Partidas | Victorias | % | Elo | Fallos |
 |---|-----|---------|---------:|----------:|--:|----:|-------:|
